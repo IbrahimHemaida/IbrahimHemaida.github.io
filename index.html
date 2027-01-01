@@ -101,6 +101,9 @@ h1 span:last-child{color:var(--accent)}
 button.shot{cursor:zoom-in}
 .shot img{width:29%;flex:none;border-radius:10px 10px 0 0;border:1px solid var(--line);border-bottom:0;box-shadow:0 10px 30px rgb(16 24 39 / .16)}
 .shot img:nth-child(2){margin-top:5%}
+.shot.wide{padding:5% 5% 0}
+.shot.wide img{width:100%;margin:0!important}
+.shot.wide img~img{display:none}
 .shot .mono{position:absolute;left:18px;bottom:6px;font:800 clamp(4rem,9vw,5.6rem)/1 var(--display);letter-spacing:-.06em;color:var(--accent);opacity:.9}
 .shot .metric{position:absolute;right:12px;bottom:12px;font:500 .75rem/1 var(--mono);background:var(--surface);color:var(--ink);padding:7px 9px;border-radius:6px;border:1px solid var(--line)}
 .card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
@@ -194,7 +197,7 @@ dialog::backdrop{background:rgb(8 12 20 / .72)}
     projects:function(s){return'<div class="cards">'+arr(s.items).map(function(i){
       var imgs=arr(i.images).concat(i.image?[i.image]:[]).map(url).filter(Boolean), tag=imgs.length?'button':'div';
       return'<article class="card"><'+tag+' class="shot"'+(imgs.length?' type="button" data-shots="'+esc(imgs.join('|'))+'" data-name="'+esc(i.name)+'" aria-label="Open '+esc(i.name)+' screenshots"':'')+'>'+
-        (imgs.length?imgs.slice(0,3).map(function(u){return'<img src="'+u+'" alt="" loading="lazy">';}).join(''):'<span class="mono" aria-hidden="true">'+initials(i.name)+'</span>')+
+        (imgs.length?imgs.slice(0,3).map(function(u,k){return'<img src="'+u+'" alt="" loading="lazy"'+(k?'':' onload="if(this.naturalWidth>this.naturalHeight)this.parentNode.classList.add(&quot;wide&quot;)"')+'>';}).join(''):'<span class="mono" aria-hidden="true">'+initials(i.name)+'</span>')+
         (i.metric?'<span class="metric">'+esc(i.metric)+'</span>':'')+'</'+tag+'><div class="card-body"><h3>'+esc(i.name)+'</h3>'+
         (i.tagline?'<p class="tag">'+esc(i.tagline)+'</p>':'')+(i.description?'<p class="desc">'+esc(i.description)+'</p>':'')+chips(i.tags)+
         (arr(i.links).filter(function(l){return url(l.url);}).length?'<div class="card-links">'+arr(i.links).filter(function(l){return url(l.url);}).map(function(l){return'<a href="'+url(l.url)+'"'+ext(l.url)+'>'+esc(l.label||'Open')+'</a>';}).join('')+'</div>':'')+

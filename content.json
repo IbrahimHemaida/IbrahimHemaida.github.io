@@ -1,13 +1,13 @@
 {
   "site": {
-    "title": "Ibrahim Hemaida | Senior Mobile Engineer, Android and Flutter"
+    "title": "Ibrahim Hemaida | Senior Mobile Engineer, Android, Flutter & AI"
   },
   "profile": {
     "name": "Ibrahim Hemaida",
-    "role": "Senior Mobile Engineer · Team Lead",
-    "headline": "I build Android and Flutter apps that millions of people use, and I lead the teams that ship them.",
+    "role": "Senior Mobile Engineer · Team Lead · AI-native",
+    "headline": "I build Android and Flutter apps that millions of people use, lead the teams that ship them, and build complete products end to end with AI agents.",
     "location": "Gaza, Palestine · Remote",
-    "availability": "Open to Senior / Lead mobile roles",
+    "availability": "Open to Senior / Lead mobile and AI engineering roles · remote",
     "email": "ibraheem.hmeda@gmail.com",
     "photo": "https://avatars.githubusercontent.com/IbrahimHemaida?s=460",
     "resumeUrl": "",
@@ -60,7 +60,7 @@
       "type": "text",
       "title": "About",
       "visible": true,
-      "body": "I'm a mobile engineer with 13 years in Kotlin and Flutter, across consumer apps, healthcare, IoT, hospitality and e-commerce. At RD Labs (USA) I was promoted to Team Lead within six months and led mobile delivery for a platform with more than 3 million active users.\n\nI care about results a business can measure: retention, conversion, stability. I also work AI-native. Coding agents are part of my daily workflow, and I built an open-source toolkit that keeps their output inside the architecture, testing and security rules a production app needs."
+      "body": "I'm a mobile engineer with 13 years in Kotlin and Flutter, across consumer apps, healthcare, IoT, hospitality and e-commerce. At RD Labs (USA) I was promoted to Team Lead within six months and led mobile delivery for a platform with more than 3 million active users.\n\nI care about results a business can measure: retention, conversion, stability. I also work AI-native. Coding agents are part of my daily workflow, and I built an open-source toolkit that keeps their output inside the architecture, testing and security rules a production app needs.\n\nIn the last year I used that workflow to ship complete products, not just features: Saydali, an offline Windows POS and accounting system for pharmacies and retail; AdRecount, an ad-attribution platform with its own MCP server for Claude; Al-Mutaz 5, an offline-first building services app; and the rebuilt Lifelong app for 100K+ users. Each one was planned, built, tested and released by me, with parallel Claude Code agents doing the heavy lifting under clean-architecture and test gates."
     },
     {
       "id": "experience",
@@ -68,6 +68,17 @@
       "title": "Experience",
       "visible": true,
       "items": [
+        {
+          "role": "Lead Flutter & AI Engineer (Contract), then AI Consultant",
+          "org": "Lifelong",
+          "period": "2026 — now",
+          "location": "KSA · Remote",
+          "bullets": [
+            "Rebuilt the full e-commerce app (v3) in 3 months for 100K+ users, with online payments and new features.",
+            "Built it AI-native with Claude Code and my own guard skills: feature-based clean architecture, unit tests and CI/CD on GitHub Actions.",
+            "Brought AI into the client team's daily work and was retained as their AI consultant. Stack: Flutter, Firebase Cloud Functions, Google Cloud, payment gateway."
+          ]
+        },
         {
           "role": "Senior Mobile Team Lead & Senior Android Developer",
           "org": "RD Labs LLC",
@@ -140,55 +151,78 @@
       "visible": true,
       "items": [
         {
-          "name": "mobile-engineering-skills",
-          "tagline": "Open-source Claude Code plugin",
-          "metric": "14 skills",
-          "description": "A free toolkit for mobile teams that work with coding agents. It scaffolds Android and Flutter projects, checks architecture, tests, security and accessibility, and diagnoses build failures.",
+          "name": "AdRecount",
+          "tagline": "Ad-attribution truth platform with a built-in MCP server",
+          "metric": "37 MCP tools",
+          "description": "Shows what each ad platform really delivered. It puts three views side by side (what the platform claims, what Singular credits, and what the order system recorded), then adds tracking QA with developer-ready fixes, alerts, unit economics, a budget simulator and a weekly WhatsApp summary. Teams can ask in Arabic inside Claude through its own MCP server. Multi-client workspaces with encrypted credentials, and write actions (pause, budget changes) that need a signed two-step confirmation and are capped and audit-logged. Piloted on a real e-commerce client; screenshots use fictional demo data.",
           "tags": [
-            "Claude Code",
-            "Open source",
-            "MIT"
+            "TypeScript",
+            "Node.js",
+            "MCP server",
+            "Claude",
+            "Express",
+            "Firestore",
+            "Cloud Run",
+            "Meta / Google / TikTok / Snap APIs",
+            "OAuth 2.1"
           ],
-          "links": [
-            {
-              "label": "GitHub",
-              "url": "https://github.com/IbrahimHemaida/mobile-engineering-skills"
-            }
-          ],
+          "links": [],
           "images": [
-            "assets/uploads/1795366958665-guard-refuses-commit.gif"
+            "assets/uploads/adrecount-01-dashboard.jpg",
+            "assets/uploads/adrecount-02-attribution.jpg",
+            "assets/uploads/adrecount-03-truth-report.jpg",
+            "assets/uploads/adrecount-04-budget-simulator.jpg",
+            "assets/uploads/adrecount-05-claude-mcp.jpg",
+            "assets/uploads/adrecount-06-ask-claude.jpg",
+            "assets/uploads/adrecount-07-alerts.jpg",
+            "assets/uploads/adrecount-08-clients.jpg",
+            "assets/uploads/adrecount-09-weekly-whatsapp.jpg",
+            "assets/uploads/adrecount-10-login.jpg"
           ]
         },
         {
-          "name": "WHO Caller ID",
-          "tagline": "AI call screening for 3M+ users",
-          "metric": "3M+ users",
-          "description": "Led the Android team at RD Labs. Launched an AI call assistant that answers calls and turns each one into a summarized transcript, plus on-device call screening.",
+          "name": "Saydali",
+          "tagline": "Offline POS, inventory & accounting for pharmacies and retail",
+          "metric": "Offline · ZATCA-ready",
+          "description": "A Windows point-of-sale and full accounting system that runs 100% offline on low-spec cashier PCs. POS and invoicing, ZATCA-style tax invoices with QR, multi-currency, inventory and warehouse transfers, drug-catalog import, general ledger, P&L, balance sheet and bank reconciliation, plus an AI assistant that answers questions about the books. Industry profiles extend it to clothing stores (size/color matrix) and bridal-dress rental. Signed licences with trial, activation and suspension. Built AI-native: parallel Claude Code agent sessions, each change passing automated gates for tests, analysis, security and performance.",
           "tags": [
-            "Kotlin",
-            "Compose",
-            "On-device NLP",
-            "A/B testing"
+            "Flutter Desktop",
+            "Windows",
+            "Dart",
+            "Offline-first",
+            "Clean Architecture",
+            "Accounting",
+            "Claude Code agents",
+            "CI/CD"
           ],
-          "links": [
-            {
-              "label": "Google Play",
-              "url": "https://play.google.com/store/apps/details?id=com.cascadialabs.who&hl=en"
-            }
-          ],
+          "links": [],
           "images": [
-            "assets/shots/who-1.jpg",
-            "assets/shots/who-2.jpg"
+            "assets/uploads/saydali-01-pos.jpg",
+            "assets/uploads/saydali-02-home-summary.jpg",
+            "assets/uploads/saydali-03-invoice.jpg",
+            "assets/uploads/saydali-04-zatca-invoice.jpg",
+            "assets/uploads/saydali-05-multi-currency.jpg",
+            "assets/uploads/saydali-06-inventory.jpg",
+            "assets/uploads/saydali-07-drug-catalog-import.jpg",
+            "assets/uploads/saydali-08-profit-loss.jpg",
+            "assets/uploads/saydali-09-balance-sheet.jpg",
+            "assets/uploads/saydali-10-bank-reconciliation.jpg",
+            "assets/uploads/saydali-11-ai-assistant.jpg",
+            "assets/uploads/saydali-12-apparel-matrix.jpg",
+            "assets/uploads/saydali-13-rental-booking.jpg",
+            "assets/uploads/saydali-14-licensing.jpg"
           ]
         },
         {
           "name": "Lifelong",
           "tagline": "E-commerce app with online payments",
           "metric": "100K+ users",
-          "description": "A live flower and gift delivery app. I lead version 3: a full redesign and new features, built AI-native with Claude Code and my own guard skills.",
+          "description": "A live flower and gift delivery app in Saudi Arabia. I rebuilt version 3 end to end in 3 months: full redesign, online payments and new features, built AI-native with Claude Code and my own guard skills, on a feature-based clean architecture with unit tests and CI/CD.",
           "tags": [
             "Flutter",
             "Firebase",
+            "Cloud Functions",
+            "Google Cloud",
             "Online payments",
             "Claude Code"
           ],
@@ -233,6 +267,102 @@
           ]
         },
         {
+          "name": "WHO Caller ID",
+          "tagline": "AI call screening for 3M+ users",
+          "metric": "3M+ users",
+          "description": "Led the Android team at RD Labs. Launched an AI call assistant that answers calls and turns each one into a summarized transcript, plus on-device call screening.",
+          "tags": [
+            "Kotlin",
+            "Compose",
+            "On-device NLP",
+            "A/B testing"
+          ],
+          "links": [
+            {
+              "label": "Google Play",
+              "url": "https://play.google.com/store/apps/details?id=com.cascadialabs.who&hl=en"
+            }
+          ],
+          "images": [
+            "assets/shots/who-1.jpg",
+            "assets/shots/who-2.jpg"
+          ]
+        },
+        {
+          "name": "Al-Mutaz 5",
+          "tagline": "Offline-first building services app for a residential complex",
+          "metric": "4 roles · offline-first",
+          "description": "Replaces paper records for a residential complex in Gaza. The guard logs water fills and elevator rides in one or two taps, even with no internet; the app prices each entry, groups billing cycles and adds monthly fees. Management tracks who paid, collects payments with receipts, keeps the cash book and exports PDF/Excel reports; residents see their own account on Android or the web. Designed for older, non-technical users: big color-coded tiles, 64 dp targets, spoken confirmation and an 8-second undo. One Flutter codebase, four roles, SQLite as the source of truth with an outbox sync to Firestore, money stored as integers.",
+          "tags": [
+            "Flutter",
+            "Riverpod",
+            "go_router",
+            "Drift / SQLite",
+            "Firebase",
+            "Cloudflare Workers",
+            "Offline-first sync",
+            "Arabic RTL"
+          ],
+          "links": [],
+          "images": [
+            "assets/uploads/al-mutaz-5-01-guard-home.jpg",
+            "assets/uploads/al-mutaz-5-02-water.jpg",
+            "assets/uploads/al-mutaz-5-03-elevator.jpg",
+            "assets/uploads/al-mutaz-5-04-dashboard.jpg",
+            "assets/uploads/al-mutaz-5-05-monthly-fees.jpg",
+            "assets/uploads/al-mutaz-5-06-past-date.jpg",
+            "assets/uploads/al-mutaz-5-07-collect-payment.jpg",
+            "assets/uploads/al-mutaz-5-08-reports.jpg",
+            "assets/uploads/al-mutaz-5-09-late-payers.jpg",
+            "assets/uploads/al-mutaz-5-10-cash-book.jpg",
+            "assets/uploads/al-mutaz-5-11-resident-account.jpg",
+            "assets/uploads/al-mutaz-5-12-resident-bill-details.jpg",
+            "assets/uploads/al-mutaz-5-13-dashboard-desktop.jpg"
+          ]
+        },
+        {
+          "name": "mobile-engineering-skills",
+          "tagline": "Open-source Claude Code plugin",
+          "metric": "14 skills",
+          "description": "A free toolkit for mobile teams that work with coding agents. It scaffolds Android and Flutter projects, checks architecture, tests, security and accessibility, and diagnoses build failures.",
+          "tags": [
+            "Claude Code",
+            "Open source",
+            "MIT"
+          ],
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/IbrahimHemaida/mobile-engineering-skills"
+            }
+          ],
+          "images": [
+            "assets/uploads/1795366958665-guard-refuses-commit.gif"
+          ]
+        },
+        {
+          "name": "Nabed",
+          "tagline": "Healthcare IoT across 100+ clinics",
+          "metric": "100+ clinics",
+          "description": "Patient education on clinic tablets and TVs, with offline-first sync, DRM-protected video and a kiosk launcher that activates devices automatically.",
+          "tags": [
+            "Android",
+            "MQTT",
+            "ExoPlayer",
+            "WCAG 2.1 AA"
+          ],
+          "links": [
+            {
+              "label": "Google Play",
+              "url": "https://play.google.com/store/apps/details?id=nabed.apps.doctorApp&hl=en"
+            }
+          ],
+          "images": [
+            "assets/shots/nabed-1.jpg",
+            "assets/shots/nabed-2.jpg"
+          ]
+        },
+        {
           "name": "PayOff",
           "tagline": "Offline peer-to-peer payment wallet",
           "metric": "Internal pilot",
@@ -245,6 +375,46 @@
           ],
           "links": [],
           "images": []
+        },
+        {
+          "name": "QE2 Hotel (Dubai)",
+          "tagline": "Smart-room guest app for the Queen Elizabeth 2 ship hotel",
+          "metric": "Digital cabin key",
+          "description": "Guests on the QE2 in Dubai open their cabin door with the phone through encrypted keys for the hotel's lock system, control lights, TV and curtains, order room service, call a Careem ride from inside the app, and browse interactive deck maps of the ship and every hotel service. Part of the Savvy hotel platform, with Savvy Buddy, the digital butler that learns each guest's preferences.",
+          "tags": [
+            "Android",
+            "Java",
+            "BLE / NFC",
+            "Lock encryption",
+            "Careem integration",
+            "Interactive maps"
+          ],
+          "links": [],
+          "images": [
+            "assets/uploads/qe2-01-home.jpg",
+            "assets/uploads/qe2-02-digital-key.jpg",
+            "assets/uploads/qe2-03-benefits.jpg",
+            "assets/uploads/qe2-04-savvy-buddy.jpg",
+            "assets/uploads/qe2-05-welcome.jpg"
+          ]
+        },
+        {
+          "name": "Savvy Hotels",
+          "tagline": "Hotel automation for 5+ luxury hotels",
+          "metric": "35% faster service",
+          "description": "Guests order room service, control the lights, air conditioning and TV, and open the door from their phone. Deployed at luxury hotels including The Address and the QE2. The platform connects hotel management systems (PMS) with in-room IoT controls, and includes Savvy Buddy, a digital butler that remembers each guest's preferences.",
+          "tags": [
+            "Android",
+            "Bluetooth",
+            "NFC",
+            "VingCard SDK"
+          ],
+          "links": [],
+          "images": [
+            "assets/shots/savvy-1.jpg",
+            "assets/shots/savvy-2.jpg",
+            "assets/shots/savvy-3.jpg"
+          ]
         },
         {
           "name": "Savvy Store",
@@ -293,45 +463,94 @@
             "E-commerce"
           ],
           "links": []
-        },
+        }
+      ]
+    },
+    {
+      "id": "earlier",
+      "type": "projects",
+      "title": "Earlier work",
+      "visible": true,
+      "items": [
         {
-          "name": "Nabed",
-          "tagline": "Healthcare IoT across 100+ clinics",
-          "metric": "100+ clinics",
-          "description": "Patient education on clinic tablets and TVs, with offline-first sync, DRM-protected video and a kiosk launcher that activates devices automatically.",
+          "name": "Ostazz",
+          "tagline": "Tutoring and school platform",
+          "metric": "Kotlin",
+          "description": "An education platform connecting students with teachers: lessons and subjects, requests, chat, homework follow-up, teacher records and ratings, and school matters in one place.",
           "tags": [
             "Android",
-            "MQTT",
-            "ExoPlayer",
-            "WCAG 2.1 AA"
-          ],
-          "links": [
-            {
-              "label": "Google Play",
-              "url": "https://play.google.com/store/apps/details?id=nabed.apps.doctorApp&hl=en"
-            }
-          ],
-          "images": [
-            "assets/shots/nabed-1.jpg",
-            "assets/shots/nabed-2.jpg"
-          ]
-        },
-        {
-          "name": "Savvy Hotels",
-          "tagline": "Hotel automation for 5+ luxury hotels",
-          "metric": "35% faster service",
-          "description": "Guests order room service, control the lights, air conditioning and TV, and open the door from their phone. Deployed at hotels including The Address and the QE2. The app connects hotel management systems with in-room IoT controls.",
-          "tags": [
-            "Android",
-            "Bluetooth",
-            "NFC",
-            "VingCard SDK"
+            "Kotlin",
+            "REST APIs",
+            "Chat"
           ],
           "links": [],
           "images": [
-            "assets/shots/savvy-1.jpg",
-            "assets/shots/savvy-2.jpg",
-            "assets/shots/savvy-3.jpg"
+            "assets/uploads/ostazz-01-lessons.jpg",
+            "assets/uploads/ostazz-02-records.jpg",
+            "assets/uploads/ostazz-03-account.jpg"
+          ]
+        },
+        {
+          "name": "Thorba",
+          "tagline": "Ride-hailing app in the style of Careem and Uber",
+          "metric": "Java",
+          "description": "Rider and captain apps for on-demand rides: live map and location, driver availability, trip requests, ratings and trip handling.",
+          "tags": [
+            "Android",
+            "Java",
+            "Google Maps",
+            "Real-time location"
+          ],
+          "links": [],
+          "images": [
+            "assets/uploads/thorba-01-driver-map.jpg",
+            "assets/uploads/thorba-02-splash.jpg",
+            "assets/uploads/thorba-03-availability.jpg"
+          ]
+        },
+        {
+          "name": "Expotech",
+          "tagline": "Event app for the Expotech technology exhibition, Gaza",
+          "metric": "Java",
+          "description": "Agenda, side activities and zones for the Expotech exhibition, with schedules by day and hall.",
+          "tags": [
+            "Android",
+            "Java"
+          ],
+          "links": [],
+          "images": [
+            "assets/uploads/expotech-01-agenda.jpg",
+            "assets/uploads/expotech-02-activities.jpg"
+          ]
+        },
+        {
+          "name": "MyNews",
+          "tagline": "Arabic news aggregator",
+          "metric": "Java",
+          "description": "Latest and breaking news from Arabic sources, with local sources, sharing and adjustable text size.",
+          "tags": [
+            "Android",
+            "Java",
+            "RSS / Twitter APIs"
+          ],
+          "links": [],
+          "images": [
+            "assets/uploads/mynews-01-feed.jpg",
+            "assets/uploads/mynews-02-article.jpg"
+          ]
+        },
+        {
+          "name": "MyPage",
+          "tagline": "Social network app",
+          "metric": "Java",
+          "description": "Profiles, friends, a home feed and messaging, with privacy controls per profile section.",
+          "tags": [
+            "Android",
+            "Java"
+          ],
+          "links": [],
+          "images": [
+            "assets/uploads/mypage-01-login.jpg"
           ]
         }
       ]
@@ -394,9 +613,12 @@
           "group": "Cross-platform",
           "tags": [
             "Flutter",
+            "Flutter Desktop (Windows)",
+            "Flutter Web",
             "BLoC",
             "Riverpod",
             "GoRouter",
+            "Drift / SQLite",
             "Kotlin Multiplatform"
           ]
         },
@@ -404,12 +626,28 @@
           "group": "AI engineering",
           "tags": [
             "Claude Code",
+            "MCP servers",
+            "AI agents & skills",
+            "Multi-agent workflows",
             "Cursor",
             "Codex",
             "Gemini API",
             "OpenAI API",
-            "Multi-agent workflows",
             "On-device ML"
+          ]
+        },
+        {
+          "group": "Backend & cloud",
+          "tags": [
+            "TypeScript",
+            "Node.js",
+            "Express",
+            "Firebase / Firestore",
+            "Cloud Functions",
+            "Google Cloud Run",
+            "Cloudflare Workers",
+            "OAuth 2.1",
+            "REST APIs"
           ]
         },
         {
@@ -454,7 +692,7 @@
       "visible": true,
       "items": [
         {
-          "label": "B.Sc. Computer Software Engineering",
+          "label": "B.Sc. Computer Systems Engineering (5-year program)",
           "url": "",
           "note": "Azhar University, Gaza · 2008 — 2014"
         },
