@@ -63,6 +63,128 @@
       "body": "I'm a mobile engineer with 13 years in Kotlin and Flutter, across consumer apps, healthcare, IoT, hospitality and e-commerce. At RD Labs (USA) I was promoted to Team Lead within six months and led mobile delivery for a platform with more than 3 million active users.\n\nI care about results a business can measure: retention, conversion, stability. I also work AI-native. Coding agents are part of my daily workflow, and I built an open-source toolkit that keeps their output inside the architecture, testing and security rules a production app needs.\n\nIn the last year I used that workflow to ship complete products, not just features: Saydali, an offline Windows POS and accounting system for pharmacies and retail; AdRecount, an ad-attribution platform with its own MCP server for Claude; Al-Mutaz 5, an offline-first building services app; and the rebuilt Lifelong app for 100K+ users. Each one was planned, built, tested and released by me, with parallel Claude Code agents doing the heavy lifting under clean-architecture and test gates."
     },
     {
+      "id": "ai",
+      "type": "ai",
+      "title": "AI-native engineering",
+      "visible": true,
+      "lede": "I lead an engineering team where **the developers are AI agents**. I set the architecture, split the work, review and make the decisions; parallel Claude Code agents build, and **automated gates decide what gets merged**. The same discipline I used leading human teams, applied to agents.",
+      "numbers": [
+        {
+          "value": "5",
+          "label": "products built end to end with AI agents in 2026"
+        },
+        {
+          "value": "14",
+          "label": "open-source skills in my Claude Code plugin"
+        },
+        {
+          "value": "37",
+          "label": "tools in the MCP server I built for AdRecount"
+        },
+        {
+          "value": "942",
+          "label": "automated tests on MasterClean at release"
+        }
+      ],
+      "flowTitle": "The Pilot · my multi-agent delivery workflow",
+      "flowIntro": "Used to build Saydali and my other recent products. Several agents work at once without stepping on each other, and work keeps moving overnight.",
+      "steps": [
+        {
+          "title": "Plan & split",
+          "text": "I break the product into phases and tasks with clear acceptance criteria, and log every key decision."
+        },
+        {
+          "title": "Claim the task",
+          "text": "Each agent books a task before it starts, so no two agents ever touch the same work."
+        },
+        {
+          "title": "Build in parallel",
+          "text": "Several Claude Code sessions run at once, each on its own branch and git worktree."
+        },
+        {
+          "title": "Open a PR",
+          "text": "Every change lands as a pull request with a clear summary. Nothing goes straight to main."
+        },
+        {
+          "title": "Verify gates",
+          "text": "Format, static analysis, unit and widget tests, golden tests, secret scanning and benchmarks must pass."
+        },
+        {
+          "title": "AI code review",
+          "text": "Guard skills review each PR for architecture, tests, security and accessibility before merge."
+        },
+        {
+          "title": "Auto-merge, 24/7",
+          "text": "A cloud agent verifies and merges ready PRs on its own, so work continues while my laptop is off."
+        },
+        {
+          "title": "Human acceptance",
+          "text": "I review demos and accept each phase; session digests carry context into the next round."
+        }
+      ],
+      "kitTitle": "What I built to make it work",
+      "items": [
+        {
+          "name": "mobile-engineering-skills",
+          "text": "Open-source Claude Code plugin for mobile teams: 6 scaffold skills, 7 guard skills and a build doctor for Android/Kotlin and Flutter. Keeps agent output inside production rules and cuts AI review cost by 40–60% with prompt caching.",
+          "tags": [
+            "Claude Code plugin",
+            "Skills",
+            "Cursor",
+            "MIT"
+          ],
+          "url": "https://github.com/IbrahimHemaida/mobile-engineering-skills",
+          "linkLabel": "GitHub"
+        },
+        {
+          "name": "Guard skills & AI code review",
+          "text": "Architecture guard (24 rules: layers, DI, UDF, modules, SOLID), plus TDD, security, accessibility, release-compliance and context-budget guards. They act as the reviewer on every PR.",
+          "tags": [
+            "Code review",
+            "Clean Architecture",
+            "TDD",
+            "Security"
+          ]
+        },
+        {
+          "name": "MCP servers",
+          "text": "I build MCP servers that let Claude work with real business systems. AdRecount's server gives Claude 37 tools across ad platforms, with OAuth 2.1 and signed two-step confirmation for any write action.",
+          "tags": [
+            "MCP",
+            "TypeScript",
+            "OAuth 2.1",
+            "Claude"
+          ]
+        },
+        {
+          "name": "workbench",
+          "text": "My own Claude Code plugin that tracks what each agent session achieved and produces progress reports, so I always know what is done and what is left.",
+          "tags": [
+            "Claude Code plugin",
+            "Reporting"
+          ]
+        },
+        {
+          "name": "Context engineering",
+          "text": "Every repo carries its own rules file, project skills, a decisions log and short session digests, so a fresh agent starts with the full picture and the same standards.",
+          "tags": [
+            "Project rules",
+            "Session digests",
+            "Decision logs"
+          ]
+        },
+        {
+          "name": "Certified",
+          "text": "Anthropic: Claude Code 101, Claude 101, AI Fluency and Introduction to Model Context Protocol. LinkedIn Learning: Prompt Engineering, Software Architecture Patterns, GitHub Actions.",
+          "tags": [
+            "Anthropic",
+            "MCP",
+            "GitHub Actions"
+          ]
+        }
+      ]
+    },
+    {
       "id": "experience",
       "type": "timeline",
       "title": "Experience",
@@ -211,6 +333,37 @@
             "assets/uploads/saydali-12-apparel-matrix.jpg",
             "assets/uploads/saydali-13-rental-booking.jpg",
             "assets/uploads/saydali-14-licensing.jpg"
+          ]
+        },
+        {
+          "name": "MasterClean",
+          "tagline": "Windows app that finds why a PC is slow and fixes it safely",
+          "metric": "942 tests",
+          "description": "A native Windows 10/11 utility, Arabic-first with full English. A rules engine (18 rules) turns live CPU, memory and disk data into a health score and a plain-language list of what is slowing the PC down; a background recorder catches sudden spikes through ETW kernel events and names the process behind them. Every system change is previewed, journaled, verified and can be undone one by one or all at once, including from the uninstaller. Startup apps, services, power modes, battery health and safe cleanup, a Ctrl+K command palette and tray monitoring. Four-layer clean architecture enforced by architecture tests, admin-level security hardening, fully offline, about 0.2% CPU in the tray. Built AI-native with Claude Code: project rules, six guard skills and phased build-and-test gates.",
+          "tags": [
+            "C# / .NET 10",
+            "WinUI 3",
+            "MVVM",
+            "ETW / WMI",
+            "Clean Architecture",
+            "xUnit",
+            "Inno Setup",
+            "Arabic RTL",
+            "Claude Code"
+          ],
+          "links": [],
+          "images": [
+            "assets/uploads/masterclean-01-home.jpg",
+            "assets/uploads/masterclean-02-fix-preview.jpg",
+            "assets/uploads/masterclean-03-timeline.jpg",
+            "assets/uploads/masterclean-04-live-monitoring.jpg",
+            "assets/uploads/masterclean-05-startup-services.jpg",
+            "assets/uploads/masterclean-06-change-history.jpg",
+            "assets/uploads/masterclean-07-cleanup.jpg",
+            "assets/uploads/masterclean-08-command-palette.jpg",
+            "assets/uploads/masterclean-09-arabic-rtl.jpg",
+            "assets/uploads/masterclean-10-light-mode.jpg",
+            "assets/uploads/masterclean-11-settings.jpg"
           ]
         },
         {
